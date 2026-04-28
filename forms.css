@@ -1,0 +1,253 @@
+/* =========================
+   Form Standards
+   ========================= */
+.form-container{
+    max-width:600px; 
+    margin:0 auto; 
+    background:#fff; 
+    border:1px solid var(--border); 
+    border-radius:8px; 
+    padding:20px;
+}
+
+.form-section{margin-bottom:18px}
+
+.form-group{margin-bottom:12px}
+
+.form-label{
+    display:block; 
+    font-size:14px; 
+    font-weight:600; 
+    margin-bottom:6px;
+}
+
+.form-input,
+.form-select,
+textarea{
+    width:100%;
+    padding:10px 12px;
+    border:1px solid var(--border);
+    border-radius:6px;
+    font-size:14px;
+    background:#fff;
+}
+
+/* Error state for inputs */
+input.error, 
+select.error, 
+textarea.error {
+    border: 2px solid var(--danger);
+    background-color: #fff5f5;
+}
+
+.error-message {
+    color: var(--danger);
+    font-size: 13px;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Success Messages in Forms */
+.form-success {
+    color: var(--success);
+    background: #d4edda;
+    border: 1px solid var(--success);
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+/* Placeholder Styling */
+.form-input::placeholder,
+.form-select::placeholder,
+textarea::placeholder {
+    color: var(--muted-2);
+    opacity: 0.7;
+    font-style: italic;
+}
+
+/* Disabled Input Fields */
+.form-input:disabled,
+.form-select:disabled,
+textarea:disabled {
+    background-color: var(--bg-pending);
+    cursor: not-allowed;
+    opacity: 0.65;
+    color: var(--muted);
+}
+
+/* Optional Field Indicator */
+.optional {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 400;
+    font-style: italic;
+    margin-left: 4px;
+}
+
+/* Help Text for Fields */
+.form-help-text {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+    display: block;
+}
+
+/* Input Field with Icon (optional enhancement) */
+.form-input-wrapper {
+    position: relative;
+}
+
+.form-input-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--muted);
+    pointer-events: none;
+}
+
+.form-input.has-icon {
+    padding-left: 40px;
+}
+
+.form-input:focus,
+.form-select:focus,
+textarea:focus{
+    outline:none; 
+    border-color:var(--primary); 
+    box-shadow:0 0 0 2px rgba(0,123,255,.10);
+}
+
+.form-error{
+    color:var(--danger); 
+    font-size:13px; 
+    margin-top:4px;
+}
+
+.required{color:var(--danger)}
+
+.form-actions{
+    display:flex; 
+    gap:10px; 
+    justify-content:flex-end; 
+    margin-top:14px;
+}
+
+.form-row{
+    display:grid; 
+    grid-template-columns:1fr 1fr; 
+    gap:12px;
+}
+
+.checkbox-group{
+    display:flex; 
+    align-items:center; 
+    gap:8px;
+}
+
+.radio-group{
+    display:flex; 
+    align-items:center; 
+    gap:12px;
+}
+
+.radio-label{
+    margin-left:8px; 
+    color:#333;
+}
+
+/* Buttons inside forms */
+
+/* Accessibility */
+input, select, textarea{font-family:inherit}
+label{cursor:pointer}
+/* Required asterisk - make it RED and prominent */
+.required {
+    color: #DC3545;
+    font-weight: 700;
+    margin-left: 2px;
+}
+
+/* Error messages - enhance visibility */
+.error-message {
+    color: #DC3545;
+    font-size: 13px;
+    display: block;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+/* Error state for inputs - stronger visual feedback */
+input.error,
+select.error,
+textarea.error {
+    border: 2px solid #DC3545 !important;
+    background-color: #fff5f5;
+}
+
+/* Error state for radio/checkbox groups */
+.radio-group.error,
+.checkbox-group.error {
+    border: 2px solid #DC3545;
+    border-radius: 6px;
+    padding: 10px;
+    background-color: #fff5f5;
+}
+
+/* Form actions - buttons layout */
+.form-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.form-actions .btn {
+    min-width: 140px;
+    padding: 12px 20px;
+}
+
+/* Primary button should be more prominent */
+.form-actions .btn-primary {
+    background: #007BFF;
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    flex: 1; /* ✅ هذا يخلي الـ primary button ياخذ المساحة المتاحة */
+}
+
+.form-actions .btn-secondary {
+    background: #6C757D;
+    color: #fff;
+    border: none;
+    flex: 0 0 140px; /* ✅ الـ secondary يضل بنفس الحجم */
+}
+
+/* Ensure all inputs are truly full-width */
+.form-input,
+.form-select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Optional field styling - already exists but verify */
+.optional {
+    color: #6C757D;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: italic;
+    margin-left: 4px;
+}
+
+/* Placeholder styling enhancement */
+.form-input::placeholder,
+.form-select::placeholder,
+textarea::placeholder {
+    color: #ADB5BD;
+    opacity: 0.8;
+    font-style: italic;
+    font-size: 13px;
+}

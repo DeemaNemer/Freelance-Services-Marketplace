@@ -1,0 +1,258 @@
+.profile-page .profile-container{
+  display: grid;
+  grid-template-columns: 30% 70%;
+  gap: 18px;
+}
+
+.profile-left-column{
+  position: sticky; 
+  top: 20px; 
+  align-self: start;
+}
+
+.profile-card{
+  background: #fff; 
+  border: 1px solid var(--border); 
+  border-radius: 8px; 
+  padding: 16px; 
+  text-align: center;
+}
+
+.profile-photo-container {
+  margin-bottom: 16px;
+}
+
+.profile-photo-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.profile-photo{
+  width: 150px; 
+  height: 150px; 
+  border-radius: 50%; 
+  object-fit: cover; 
+  display: block; 
+  margin: 0 auto;
+}
+
+.photo-upload-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.3s;
+}
+
+.photo-upload-overlay:hover {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.photo-upload-overlay input[type="file"] {
+  display: none;
+}
+
+.profile-info {
+  margin-top: 12px;
+}
+
+.profile-name{
+  margin: 12px 0 4px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.profile-email{
+  margin: 0 0 8px; 
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.role-badge{
+  display: inline-block; 
+  margin: 6px 0 8px; 
+  padding: 5px 15px; 
+  border-radius: 15px; 
+  color: #fff; 
+  font-size: 12px; 
+  font-weight: 700;
+}
+
+.role-badge-client{
+  background: #007BFF;
+}
+
+.role-badge-freelancer{
+  background: #28A745;
+}
+
+.member-since{
+  font-size: 12px; 
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+/* Statistics Card */
+.statistics-card{
+  background: #fff; 
+  border: 1px solid var(--border); 
+  border-radius: 8px; 
+  padding: 16px; 
+  margin-top: 16px;
+}
+
+.statistics-card h3{
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.stats-grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  grid-auto-rows: 1fr; /* Equal height cells */
+}
+
+.stat-item{
+  background: #fff; 
+  border: 1px solid #DEE2E6; 
+  border-radius: 8px; 
+  padding: 16px; 
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-icon {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.stat-item .stat-value{
+  font-size: 32px; 
+  font-weight: 700;
+  margin: 4px 0;
+}
+
+.stat-item .stat-label{
+  font-size: 14px; 
+  color: #6C757D;
+  margin-top: 4px;
+}
+
+.stat-item.stat-active .stat-value{
+  color: #28A745;
+}
+
+.stat-item.stat-featured .stat-value{
+  color: #FFD700;
+}
+
+/* Profile Form */
+.profile-right-column {
+  background: #fff;
+}
+
+.profile-right-column h1{
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.profile-right-column .profile-form{
+  background: #fff; 
+  border: 1px solid var(--border); 
+  border-radius: 8px; 
+  padding: 24px;
+}
+
+.form-section {
+  margin-bottom: 32px;
+}
+
+.form-section h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--border);
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.form-input:focus,
+.form-select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.form-group small {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #5a6268;
+}
